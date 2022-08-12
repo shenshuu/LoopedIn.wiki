@@ -1,4 +1,4 @@
-## `Users`
+## `users`
 | column_name        | data_type | details                        |
 |--------------------|-----------|--------------------------------|
 | `id`               | integer   | not null, primary_key |
@@ -20,7 +20,7 @@
 * index on `session_token, unique: true`
 * has many `experiences, educations, connections, posts, comments`
 
-## `Experiences`
+## `experiences`
 | column_name       | data_type | details                        |
 |-------------------|-----------|--------------------------------|
 | `id`              | integer   | not null, primary_key |
@@ -39,7 +39,7 @@
 * index on `user_id`
 * belongs to `user`
 
-## `Educations`
+## `educations`
 | column_name   | data_type | details                        |
 |---------------|-----------|--------------------------------|
 | `id`          | integer   | not null, primary_key          |
@@ -58,7 +58,7 @@
 * index on `user_id`
 * belongs to `user`
 
-## `Posts`
+## `posts`
 | column_name  | data_type | details                        |
 |--------------|-----------|--------------------------------|
 | `id`         | integer   | not null, primary_key          |
@@ -71,7 +71,7 @@
 * index on `user_id`
 * belongs to `user`
 
-## `Comments`
+## `comments`
 | column_name         | data_type | details                        |
 |---------------------|-----------|--------------------------------|
 | `id`                | integer   | not null, primary_key          |
@@ -88,7 +88,7 @@
 * index on `user_id, post_id, parent_comment_id`
 * has one `parent_comment`
 
-## `Connections`
+## `connections`
 | column_name  | data_type | details                        |
 |--------------|-----------|--------------------------------|
 | `id`         | integer   | not null, primary_key          |
@@ -101,7 +101,7 @@
 * `user2_id` references `users`
 * index on `user1_id, user2_id`
 
-## `Likes`
+## `likes`
 | column_name     | data_type | details                                          |
 |-----------------|-----------|--------------------------------------------------|
 | `id`            | integer   | not null, primary_key                            |
