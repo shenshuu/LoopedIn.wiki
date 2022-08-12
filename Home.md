@@ -1,4 +1,5 @@
 Welcome to the LoopedIn wiki!
+[LoopedIn](#)
 
 # LoopedIn Design Documents 
 * [MVP List](https://github.com/shenshuu/LoopedIn/wiki/MVP-List)
