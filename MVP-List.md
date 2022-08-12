@@ -22,23 +22,19 @@ LoopedIn is a clone of LinkedIn, the largest professional networking community o
 * Users will be able to create, edit, and remove a comment from a post 
 * Users will be able to upload pictures 
 
-
-### 5. Search (1.5 days)
-* Users will be able to search up other users to connect with them 
-* Users will be able to click on results from search 
-
-
-### 6. User Connections (1.5 days) 
+### 5. User Connections (1.5 days) 
 * User connections will be stored in a database 
 * Users will be able to send requests to connect with other users 
 
-
-### 7. Homepage (2 days) 
+### 6. Homepage (2 days) 
 * Users will be able to view a homepage with all the activity of their connections 
 
-
-### 8. Networking (1 day)
+### 7. Networking (1 day)
 * Users will be able to view a network page with recommended connections 
 
+### 8. Production README (0.5 days)
 
-### 9. Production README (0.5 days)
+## Bonus Features 
+### Search (1.5 days)
+* Users will be able to search up other users to connect with them 
+* Users will be able to click on results from search 
