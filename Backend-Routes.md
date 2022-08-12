@@ -1,3 +1,7 @@
+## HTML 
+* `GET /` - `static_pages#root`
+
+## API Endpoints 
 ### `users`
 * `GET /api/users/:id` - fetches the user's profile page, which contains the user's education and experience. 
 * `PATCH /api/users/:id` - updates the user's profile page
