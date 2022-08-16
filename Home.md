@@ -1,6 +1,6 @@
 Welcome to the LoopedIn wiki!
 
-Check out the live site here! -> [LoopedIn](#)
+Check out the live site here! -> [LoopedIn](https://loopedin1.herokuapp.com/#/)
 
 # LoopedIn Design Documents 
 * [MVP List](https://github.com/shenshuu/LoopedIn/wiki/MVP-List)
